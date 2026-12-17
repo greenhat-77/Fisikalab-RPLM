@@ -1,0 +1,34 @@
+/* ==========================================================================
+   FisikaLab.id — Stylesheet kustom
+   (Utilitas Tailwind tetap dimuat lewat CDN di index.html)
+   ========================================================================== */
+
+/* Kustomisasi dasar & transisi halus */
+body {
+  background-color: #F8FAFC;
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-view {
+  display: none;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.page-view.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Grid latar belakang simulasi bergaya kertas milimeter sains */
+.canvas-grid-bg {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, #f1f5f9 1px, transparent 1px),
+    linear-gradient(to bottom, #f1f5f9 1px, transparent 1px);
+  background-size: 20px 20px;
+}
